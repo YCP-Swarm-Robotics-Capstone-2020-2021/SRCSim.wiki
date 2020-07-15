@@ -1,0 +1,1 @@
+This is an article describing the vehicle state machine module. 
